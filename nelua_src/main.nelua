@@ -3,20 +3,16 @@ require 'gfx'
 require 'hid'
 
 gfxInitDefault()
-defer gfxExit() end
-C3D_Init(C3D_DEFAULT_CMDBUF_SIZE)
-C2D_Init(C2D_DEFAULT_MAX_OBJECTS)
-C2D_Prepare()
+consoleInit(GFX_TOP, nilptr)
+
+printf("Hello from Nelua on Nintendo 3DS!\n")
+printf("Press START to exit.\n")
 
 while aptMainLoop() do
   hidScanInput()
-  local kDown: uint32 = hidKeysDown()
-
-  if (kDown & KEY_A) ~= 0 then
+  if (hidKeysDown() & KEY_START) ~= 0 then
     break
   end
-
-  gfxFlushBuffers()
-  gfxSwapBuffers()
-  gspWaitForVBlank()
 end
+
+gfxExit()

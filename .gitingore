@@ -1,0 +1,6 @@
+*.sdmh
+*.elf
+*.3dsx
+source/*
+build.log
+build/*

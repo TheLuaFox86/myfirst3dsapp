@@ -38,9 +38,9 @@ DATA		:=	data
 INCLUDES	:=	include
 GRAPHICS	:=	gfx
 GFXBUILD	:=	$(BUILD)
-APP_TITLE	:=	Hello, neLua to 3ds!
-APP_AUTHOR	:=	TheLuaFox86
-APP_DESCRIPTION	:=	A neLua on devkit pro example
+APP_TITLE	:=	Hello NeLua
+APP_AUTHOR	:=	Foxbrew Studios
+APP_DESCRIPTION	:=	A app showing an example of a nelua program on 3ds
 ICON	:=	icon.png
 
 #---------------------------------------------------------------------------------

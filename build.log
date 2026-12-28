@@ -1,0 +1,10 @@
+[Step 1] OK
+
+[Step 2] rm -r ./source/
+  exec: bash -c "rm -r ./source/" > "/tmp/lua_utdz7q" 2>&1
+[Step 2] OK
+
+[Step 3] make clean
+  exec: bash -c "make clean" > "/tmp/lua_B9UrKw" 2>&1
+  clean ...
+[Step 3] OK
